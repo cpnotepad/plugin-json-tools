@@ -2,9 +2,11 @@
   "schema": 1,
   "id": "cpnotepad-json-tools",
   "sdk": 1,
-  "min_app": "0.3.5",
+  "min_app": "0.3.6",
   "max_app_exclusive": null,
-  "platforms": ["all"],
-  "description": "Format, minify and recursively sort JSON. Requires the marketplace-enabled 0.3.5 test build or a later editor with these JSON command capabilities. The stock v0.3.5 release is not supported. Declarative, no Wasm or native DLL.",
+  "platforms": [
+    "all"
+  ],
+  "description": "JSON formatting, tree navigation, syntax checks, schemas, data conversion and import.",
   "license": "MIT"
 }
